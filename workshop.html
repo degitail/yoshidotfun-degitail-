@@ -299,9 +299,7 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
       <div><span>会場</span>岡山駅周辺の会議室</div>
       <div><span>定員</span><span id="hero-capacity"></span></div>
       <div><span>参加費</span>3,500円〜（詳しくは下の料金表へ）</div>
-    </div>
-    <p class="hero-body" style="margin-bottom:28px">同じ日程で「初心者向けセットアップ講習」（11:00〜15:00）も選べます。</p>
-    <a href="#reserve" class="cta-btn">参加を申し込む</a>
+    </div>    <a href="#reserve" class="cta-btn">参加を申し込む</a>
   </div>
 </section>
 
@@ -352,7 +350,7 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
   <div class="wrap sec">
     <p class="sec-eyebrow">DATES</p>
     <h2>開催日程</h2>
-    <p class="course-label" style="margin-bottom:16px">毎週水曜はオンライン、第2土曜・第4日曜は岡山で対面開催（1月はオンラインのみ）</p>
+    <p class="course-label" style="margin-bottom:16px">毎週水曜はオンライン、第2土曜・第4日曜は岡山で対面開催</p>
     <div id="calendar-wrap"></div>
     <p class="course-note" style="margin:10px 0 22px">■ 対面（岡山）　■ オンライン（Zoom）</p>
     <div class="date-grid" id="date-grid"></div>
@@ -448,7 +446,7 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
         <tbody>
           <tr>
             <td>1日コース<span class="pt-sub">Muse完全マスター／本格バイブコーディング（11:00〜18:00）</span></td>
-            <td>3,500円</td><td>3,000円</td><td>2,800円</td><td>2,500円</td>
+            <td>3,500円</td><td>3,000円</td><td>2,800円</td><td>2,800円</td>
           </tr>
           <tr>
             <td>初心者向けセットアップ講習<span class="pt-sub">11:00〜15:00</span></td>
@@ -801,7 +799,7 @@ EVENTS.forEach(e=>{
 })();
 // ponytail: 時間・定員は先頭の受付中の回で代表させる。回ごとに違う設定にするならここを分ける
 const summary=NEXT_EVENT
-  ? `次回 ${NEXT_EVENT.label} ほか、毎週水曜はオンライン／第2土曜・第4日曜は岡山で開催（1月はオンラインのみ）`
+  ? `毎週水曜はオンライン／第2土曜・第4日曜は岡山で開催`
   : '次回日程は調整中です（先行案内を受付中）';
 document.getElementById('hero-dates').append(summary);
 document.getElementById('hero-capacity').textContent=OPEN_EVENTS.length
@@ -827,8 +825,8 @@ const STRIPE_LINK_PREPAID_1800 = 'https://buy.stripe.com/28E9AU4BX1Fj1IS8gY3Ru01
 
 // 参加する会ごとの時間と料金（ここを編集すれば表示・申込・決済リンクがすべて変わる）
 const TYPES = {
-  'Muse完全マスター':{time:'11:00〜18:00',prices:{'当日払い':'3,500円','事前決済':'3,000円','友達と2名以上':'2,800円','リピーター':'2,500円'},stripe:STRIPE_LINK_PREPAID_3000},
-  '本格バイブコーディング':{time:'11:00〜18:00',prices:{'当日払い':'3,500円','事前決済':'3,000円','友達と2名以上':'2,800円','リピーター':'2,500円'},stripe:STRIPE_LINK_PREPAID_3000},
+  'Muse完全マスター':{time:'11:00〜18:00',prices:{'当日払い':'3,500円','事前決済':'3,000円','友達と2名以上':'2,800円','リピーター':'2,800円'},stripe:STRIPE_LINK_PREPAID_3000},
+  '本格バイブコーディング':{time:'11:00〜18:00',prices:{'当日払い':'3,500円','事前決済':'3,000円','友達と2名以上':'2,800円','リピーター':'2,800円'},stripe:STRIPE_LINK_PREPAID_3000},
   'セットアップ講習':{time:'11:00〜15:00',prices:{'当日払い':'2,000円','事前決済':'1,800円','友達と2名以上':'1,800円','リピーター':'1,500円'},stripe:STRIPE_LINK_PREPAID_1800},
 };
 const STRIPE_REDIRECT_DELAY_MS = 1500;
