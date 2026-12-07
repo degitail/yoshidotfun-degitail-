@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Claude Code & Codex & Muse 勉強合宿 in 岡山 | デジテイル -岡山のAI学び舎-</title>
-<meta name="description" content="岡山開催のClaude Code・Codex・Muse勉強会。コースは初心者向けセットアップ講習／Muse完全マスター／本格バイブコーディングの3つ。毎週水曜はオンライン、第2土曜・第4日曜は岡山で対面開催（1月はオンラインのみ）。">
+<title>AIエージェント勉強会 in 岡山 | デジテイル -岡山のAI学び舎-</title>
+<meta name="description" content="岡山開催のAIエージェント勉強会。コースは初心者向けセットアップ講習／Muse完全マスター／本格バイブコーディングの3つ。毎週水曜オンライン、第2土曜・第4日曜は岡山で対面（1月はオンラインのみ）。">
 <link rel="icon" href="icon.png" type="image/png">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -151,6 +151,13 @@ nav .nav-cta:hover{background:var(--black);color:var(--paper)}
 .price-value small{font-size:14px;margin-left:3px}
 .price-detail{font-size:12.5px;line-height:1.65;color:var(--dim)}
 .price-card.recommend .price-detail{color:var(--muted)}
+.price-table-wrap{overflow-x:auto}
+.price-table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+.price-table th,.price-table td{border:1px solid var(--line);padding:12px 14px;text-align:right;white-space:nowrap}
+.price-table th{background:var(--dark);color:var(--paper);font-size:13px;letter-spacing:.05em;text-align:right}
+.price-table th:first-child,.price-table td:first-child{text-align:left;white-space:normal}
+.price-table td:first-child{font-weight:700}
+.price-table .pt-sub{display:block;font-weight:400;font-size:12px;color:var(--dim);margin-top:2px}
 
 /* ── BEFORE YOU COME / FAQ ── */
 .check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;list-style:none}
@@ -278,22 +285,22 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
 <!-- HERO -->
 <section class="s-dark">
   <div class="wrap hero">
-    <p class="hero-eyebrow">デジテイル -岡山のAI学び舎- ／ 勉強会</p>
-    <h1>Claude Code &amp; Codex &amp; Muse<br>勉強合宿 in 岡山</h1>
+    <p class="hero-eyebrow">デジテイル -岡山のAI学び舎- ／ AIエージェント勉強会</p>
+    <h1>AIエージェント勉強会<br>in 岡山</h1>
     <p class="hero-lead">その日のうちに、ひとり立ち。</p>
-    <p class="hero-body">何度も通うスクールではありません。高額な教材も買いません。1日でつくって、明日から自分で使えるところまで、いっしょに進めます。現役のプロAIエンジニアが、つまずいたところもその場で直接教えます。毎月開催で、次回日程が決まり次第、先行案内に登録いただいた方からご案内します。</p>
+    <p class="hero-body">通い続けるスクールでも、高額な教材もなし。1日でつくって、明日から自分で使えるよう進めます。現役のプロAIエンジニアがその場で直接教えます。</p>
     <ul class="hero-outcomes" aria-label="参加後に持ち帰れるもの">
-      <li>Claude Code、Codex、Muse のいずれかを自分のPCで使える状態にする</li>
-      <li>コースは3種類。セットアップ講習／Muse完全マスター／本格バイブコーディングから目的に合うものを選ぶ</li>
-      <li>「ひとり立ちチェック」で、明日から一人で使い続けられるかを確認する</li>
+      <li>使うAI（Claude Code／Codex／Muse）を自分のPCで使える状態にする</li>
+      <li>3コースから、目的に合うものを選ぶ</li>
+      <li>「ひとり立ちチェック」で、一人で続けられるかを確認する</li>
     </ul>
     <div class="hero-meta">
       <div id="hero-dates"><span>日時</span></div>
       <div><span>会場</span>岡山駅周辺の会議室</div>
       <div><span>定員</span><span id="hero-capacity"></span></div>
-      <div><span>参加費</span>1日コース 3,500円〜／セットアップ講習 2,000円〜（リピーター割引あり）</div>
+      <div><span>参加費</span>3,500円〜（詳しくは下の料金表へ）</div>
     </div>
-    <p class="hero-body" style="margin-bottom:28px">同じ日程で、4時間の「初心者向けセットアップ講習」（10:00〜14:00）にも参加できます。開催日以外でも、人数が集まれば別日程で実施できます。ご希望の日は申込フォームにご記入ください。</p>
+    <p class="hero-body" style="margin-bottom:28px">同じ日程で「初心者向けセットアップ講習」（11:00〜15:00）も選べます。</p>
     <a href="#reserve" class="cta-btn">参加を申し込む</a>
   </div>
 </section>
@@ -304,7 +311,7 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
     <div style="max-width:640px">
       <p class="course-label" style="margin-bottom:6px">NEW ／ ONLINE LECTURE</p>
       <p style="font-size:clamp(18px,2.4vw,24px);font-weight:700;line-height:1.5">分野をしぼって90分で学べる<br>オンライン講座をはじめました</p>
-      <p style="font-size:14px;color:var(--dim);margin-top:8px">AIセットアップ、SNS自動化、動画生成、アプリ制作、AITuberなど全7講座。Zoomでマンツーマンまたは少人数で受講できます。</p>
+      <p style="font-size:14px;color:var(--dim);margin-top:8px">全7講座をZoomで受講できます。</p>
     </div>
     <a href="online-lecture.html" class="cta-btn dark">オンライン講座を見る</a>
   </div>
@@ -315,25 +322,24 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
   <div class="wrap sec">
     <p class="sec-eyebrow">COURSES</p>
     <h2>えらべる3コース</h2>
-    <p class="course-label" style="margin-bottom:16px">目的に合わせて、どれか1つを選びます</p>
     <div class="courses">
       <div class="course-card">
         <div class="course-head"><span class="course-num">1</span><span class="course-name">初心者向けセットアップ講習</span></div>
-        <p class="course-label">全AI対象／10:00〜14:00</p>
-        <p class="course-desc">Claude Code・Codex・Museなど、使うAIはどれでもOK。アカウントの登録から、自分のPCで実際に使える状態にするまでを一緒に進めます。AIをこれから始める方向けです。</p>
+        <p class="course-label">全AI対象／11:00〜15:00</p>
+        <p class="course-desc">使うAIはどれでもOK。アカウント登録から、自分のPCで使える状態にするまで一緒に進めます。</p>
       </div>
       <div class="course-card">
         <div class="course-head"><span class="course-num">2</span><span class="course-name">Muse完全マスター</span></div>
-        <p class="course-label">Museで「作る・発信する」／10:00〜17:00</p>
-        <p class="course-desc">SNSの投稿づくりや動画生成（台本・画像・音声づくり）など、Museを使ってコンテンツや資料を自分で作れるようになるコースです。まずは1本・1投稿を完成させるところまで進めます。</p>
+        <p class="course-label">Museで作る・発信する／11:00〜18:00</p>
+        <p class="course-desc">MuseでSNS投稿や動画など、コンテンツや資料を作れるようになるコース。まず1本・1投稿の完成を目指します。</p>
       </div>
       <div class="course-card">
         <div class="course-head"><span class="course-num">3</span><span class="course-name">本格バイブコーディング</span></div>
-        <p class="course-label">Claude Codeなどで「仕組みを作る」／10:00〜17:00</p>
-        <p class="course-desc">ゲーム開発、アプリ開発、SNS投稿の完全自動化（予約投稿や定期実行の仕組みまで）、業務自動化ツールやホームページ制作など、作ったものが自動で回る仕組みまで作り込むコースです。</p>
+        <p class="course-label">Claude Codeなどで仕組みを作る／11:00〜18:00</p>
+        <p class="course-desc">ゲーム・アプリ開発、SNSの完全自動化、業務自動化ツール、HP制作など、自動で回る仕組みまで作り込むコース。</p>
       </div>
     </div>
-    <p class="course-note">＊ 迷った場合の目安：コンテンツを作れるようになりたい方は「Muse完全マスター」、作ったものを自動で回る仕組みにしたい方は「本格バイブコーディング」です。申込フォームで使用するAI（Claude Code／Codex／Muse）も選べます。</p>
+    <p class="course-note">＊ 迷ったら：作りたい方は「Muse完全マスター」、自動化したい方は「本格バイブコーディング」。使うAIはフォームで選べます。</p>
     <div class="section-cta">
       <p>コースは申込フォームで選べます</p>
       <a href="#reserve" class="cta-btn dark">日程を選んで申し込む</a>
@@ -350,9 +356,9 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
     <div id="calendar-wrap"></div>
     <p class="course-note" style="margin:10px 0 22px">■ 対面（岡山）　■ オンライン（Zoom）</p>
     <div class="date-grid" id="date-grid"></div>
-    <p class="course-note" style="margin-top:14px">＊ 先行案内・キャンセル待ちの登録は、申込フォームの「質問・要望」欄に「先行案内希望」と書いて送信してください（お支払いは日程確定後のご案内で大丈夫です）。申込締切は開催3日前です。申込が少人数の場合は、カフェ等での1対1形式に変更して開催する場合があります。その場合は事前にメールでご案内します。また、開催日以外でも人数が集まれば別日程で実施できます。ご希望の日があれば、申込フォームの「質問・要望」欄にご記入ください。</p>
+    <p class="course-note" style="margin-top:14px">＊ 先行案内・キャンセル待ちは、フォームの「質問・要望」欄に「先行案内希望」と書いて送信（お支払いは日程確定後）。申込締切は開催3日前。少人数時はカフェ等での1対1形式になる場合があり、事前にメールでご案内します。</p>
     <div class="section-cta">
-      <p>参加はいずれか1日です。都合のよい日を複数選べます</p>
+      <p>参加はいずれか1日です</p>
       <a href="#reserve" class="cta-btn dark">希望日を選ぶ</a>
     </div>
   </div>
@@ -363,18 +369,17 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
   <div class="wrap sec">
     <p class="sec-eyebrow" style="color:var(--muted)">TIMETABLE</p>
     <h2>当日の流れ</h2>
-    <div class="flow-table">
-      <time>10:00</time><span>イントロ・プラン選択</span>
-      <time>10:30</time><span>セットアップ</span>
-      <time>11:00</time><span>制作①<small>設計と土台づくり</small></span>
-      <time>12:00</time><span>お昼休憩</span>
-      <time>13:00</time><span>制作②<small>個別サポートあり</small></span>
-      <time>15:00</time><span>休憩</span>
-      <time>15:15</time><span>制作③<small>動作確認・仕上げ</small></span>
-      <time>16:30</time><span>成果共有・ひとり立ちチェック</span>
-      <time>17:00</time><span>終了</span>
+    <div class="flow-table">      <time>11:00</time><span>イントロ・コース確認</span>
+      <time>11:30</time><span>セットアップ</span>
+      <time>12:00</time><span>制作①<small>設計と土台づくり</small></span>
+      <time>13:00</time><span>お昼休憩</span>
+      <time>14:00</time><span>制作②<small>個別サポートあり</small></span>
+      <time>16:00</time><span>休憩</span>
+      <time>16:15</time><span>制作③<small>動作確認・仕上げ</small></span>
+      <time>17:30</time><span>成果共有・ひとり立ちチェック</span>
+      <time>18:00</time><span>終了</span>
     </div>
-    <p style="font-size:13.5px;color:var(--muted);margin-top:18px">＊ 上は1日コース（10:00〜17:00）の流れです。セットアップ講習は10:00〜14:00です。ノートPC必須（iOSアプリのテーマはMac）。昼食は各自でお取りください。</p>
+    <p style="font-size:13.5px;color:var(--muted);margin-top:18px">＊ 1日コース（11:00〜18:00）の流れです。セットアップ講習は11:00〜15:00。ノートPC必須、昼食は各自。</p>
   </div>
 </section>
 
@@ -395,17 +400,17 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
       <figure class="gallery-slide">
         <img src="素材/workshop-01.jpg" width="864" height="1152" loading="lazy" decoding="async"
              alt="少人数の勉強会で参加者がノートパソコンを操作している様子">
-        <figcaption>少人数で、分からないところを相談しながらそれぞれの制作を進めます。</figcaption>
+        <figcaption>少人数で相談しながら、それぞれの制作を進めます。</figcaption>
       </figure>
       <figure class="gallery-slide">
         <img src="素材/workshop-02.jpg" width="864" height="1152" loading="lazy" decoding="async"
              alt="参加者がノートパソコンでコードを書きながら制作している様子">
-        <figcaption>自分のPCで実際にコードや画面を確認しながら、作りたいものを形にします。</figcaption>
+        <figcaption>自分のPCで、作りたいものを形にします。</figcaption>
       </figure>
       <figure class="gallery-slide">
         <img src="素材/workshop-03.jpg" width="1170" height="773" loading="lazy" decoding="async"
              alt="前回の勉強会の様子をイラスト化したもの。参加者がノートパソコンを広げて制作している様子">
-        <figcaption>前回（2026年11月29日）の勉強会の様子をイラスト化したものです。少人数で、それぞれの制作を進めました。</figcaption>
+        <figcaption>前回（2026年11月29日）の様子をイラスト化したもの。</figcaption>
       </figure>
     </div>
   </div>
@@ -420,16 +425,11 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
       <div class="course-card">
         <div class="course-head"><span class="course-num">済</span><span class="course-name">2026年11月29日（日）開催</span></div>
         <p class="course-label">会場：西川アイプラザ（岡山）／10:00〜17:00</p>
-        <p class="course-desc">少人数で、それぞれが選んだプランの制作を進めました。つまずいたところはその場で講師が直接サポートし、その日のうちに動くところまで仕上げる形で開催しました。</p>
-      </div>
-      <div class="course-card">
-        <div class="course-head"><span class="course-num">例</span><span class="course-name">取り組めることの例</span></div>
-        <p class="course-label">プランに沿って、その日のうちに完成を目指します</p>
-        <p class="course-desc">SNS投稿の完全自動化、動画生成の自動化、Xリサーチの自動化など、申込時に選んだプランに沿って制作します。完成した仕組みは、翌日からそのまま自分の作業で使えます。</p>
+        <p class="course-desc">少人数で、それぞれのコースの制作を進め、その日のうちに動くところまで仕上げました。</p>
       </div>
     </div>
     <div class="section-cta">
-      <p>参加者が実際に作ったものは、参加レポのページで紹介しています</p>
+      <p>参加者が作ったものは参加レポで紹介中</p>
       <a href="report.html" class="cta-btn dark">参加レポを見る</a>
     </div>
   </div>
@@ -440,66 +440,28 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
   <div class="wrap sec">
     <p class="sec-eyebrow">PRICING</p>
     <h2>参加費</h2>
-    <p class="course-label" style="margin-bottom:12px">1日コース（Muse完全マスター／本格バイブコーディング 10:00〜17:00）</p>
-    <div class="pricing-grid">
-      <div class="price-card">
-        <div class="price-label">当日払い（1名）</div>
-        <div class="price-value">3,500<small>円／人</small></div>
-        <p class="price-detail">開催当日に会場でお支払いください。</p>
-      </div>
-      <div class="price-card">
-        <div class="price-label">友達と2名以上で参加</div>
-        <div class="price-value">2,800<small>円／人</small></div>
-        <p class="price-detail">同じ日に2名以上で参加する場合の1名あたりの料金です。お支払い方法は、お申込み後に別途ご案内します。</p>
-      </div>
-      <div class="price-card recommend">
-        <div class="price-label">事前決済</div>
-        <div class="price-value">3,000<small>円／人</small></div>
-        <p class="price-detail">お申込み完了後、Stripe（オンライン決済サービス）のお支払いページからお支払いください。事前決済は開催日の前日までです。</p>
-      </div>
-      <div class="price-card">
-        <div class="price-label">リピーター（2回目以降）</div>
-        <div class="price-value">2,500<small>円／人</small></div>
-        <p class="price-detail">過去にご参加いただいた方の料金です。申込時にその旨をお知らせください。お支払い方法は別途ご案内します。</p>
-      </div>
+    <div class="price-table-wrap">
+      <table class="price-table">
+        <thead>
+          <tr><th>コース</th><th>当日払い</th><th>事前決済</th><th>友達と2名以上</th><th>リピーター</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1日コース<span class="pt-sub">Muse完全マスター／本格バイブコーディング（11:00〜18:00）</span></td>
+            <td>3,500円</td><td>3,000円</td><td>2,800円</td><td>2,500円</td>
+          </tr>
+          <tr>
+            <td>初心者向けセットアップ講習<span class="pt-sub">11:00〜15:00</span></td>
+            <td>2,000円</td><td>1,800円</td><td>1,800円</td><td>1,500円</td>
+          </tr>
+          <tr>
+            <td>オンライン参加<span class="pt-sub">毎週水曜・Zoom（時間は調整）</span></td>
+            <td>ー</td><td>2,000円</td><td>1,500円</td><td>1,500円</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
-    <p class="course-label" style="margin:28px 0 12px">初心者向けセットアップ講習（10:00〜14:00）</p>
-    <div class="pricing-grid">
-      <div class="price-card">
-        <div class="price-label">当日払い（1名）</div>
-        <div class="price-value">2,000<small>円／人</small></div>
-        <p class="price-detail">開催当日に会場でお支払いください。</p>
-      </div>
-      <div class="price-card">
-        <div class="price-label">友達と2名以上で参加</div>
-        <div class="price-value">1,800<small>円／人</small></div>
-        <p class="price-detail">同じ日に2名以上で参加する場合の1名あたりの料金です。お支払い方法は、お申込み後に別途ご案内します。</p>
-      </div>
-      <div class="price-card recommend">
-        <div class="price-label">事前決済</div>
-        <div class="price-value">1,800<small>円／人</small></div>
-        <p class="price-detail">お申込み完了後、Stripe（オンライン決済サービス）のお支払いページからお支払いください。事前決済は開催日の前日までです。</p>
-      </div>
-      <div class="price-card">
-        <div class="price-label">リピーター（2回目以降）</div>
-        <div class="price-value">1,500<small>円／人</small></div>
-        <p class="price-detail">過去にご参加いただいた方の料金です。申込時にその旨をお知らせください。お支払い方法は別途ご案内します。</p>
-      </div>
-    </div>
-    <p class="course-label" style="margin:28px 0 12px">オンライン参加（Zoom）</p>
-    <div class="pricing-grid">
-      <div class="price-card recommend">
-        <div class="price-label">事前決済</div>
-        <div class="price-value">2,000<small>円／人</small></div>
-        <p class="price-detail">会場への移動なしで、岡山会場と同じ内容に参加できます。お支払い方法は申込後にメールでご案内します。</p>
-      </div>
-      <div class="price-card">
-        <div class="price-label">友達と2名以上で参加</div>
-        <div class="price-value">1,500<small>円／人</small></div>
-        <p class="price-detail">同じ日に2名以上で参加する場合の1名あたりの料金です。お支払い方法は、お申込み後に別途ご案内します。</p>
-      </div>
-    </div>
-    <p class="course-note" style="margin-top:14px">＊ オフライン（岡山会場）の参加費はドリンク代込みです。オンライン参加に当日払いはありません。オンライン参加のリピーター料金は1,500円／人です。</p>
+    <p class="course-note" style="margin-top:14px">＊ 料金はすべて1名あたり。オフラインはドリンク代込みです。事前決済は開催日の前日まで（Stripe）。友達割引・リピーターのお支払い方法は申込後にご案内します。</p>
   </div>
 </section>
 
@@ -507,22 +469,21 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
 <section class="s-light">
   <div class="wrap sec">
     <p class="sec-eyebrow">OPTIONS</p>
-    <h2>有料オプション・リピーターの方へ</h2>
+    <h2>有料オプション</h2>
     <div class="courses">
       <div class="course-card">
         <div class="course-head"><span class="course-num">1</span><span class="course-name">後日フォローZoom（90分）</span></div>
-        <p class="course-label">+2,000円／開催後に日程を調整します</p>
-        <p class="course-desc">参加後に詰まったところや、次に作りたいものをオンラインで一緒に進めます。オンライン講座（90分）と同じ料金です。申込フォームの「質問・要望」欄に「フォローZoom希望」とご記入ください。</p>
+        <p class="course-label">+2,000円</p>
+        <p class="course-desc">参加後に詰まったところや、次に作りたいものをオンラインで一緒に進めます。申込時に「フォローZoom希望」とお知らせください。</p>
       </div>
       <div class="course-card">
         <div class="course-head"><span class="course-num">2</span><span class="course-name">2週間チャット伴走</span></div>
-        <p class="course-label">+3,000円／開催日から2週間</p>
-        <p class="course-desc">開催後の2週間、作った仕組みを使いながら出てきた疑問をチャットで相談できます。ひとり立ちまでの最後の詰めにご利用ください。申込フォームの「質問・要望」欄に「チャット伴走希望」とご記入ください。</p>
+        <p class="course-label">+3,000円／2週間</p>
+        <p class="course-desc">開催後の2週間、作ったものを使いながら出てきた疑問をチャットで相談できます。申込時に「チャット伴走希望」とお知らせください。</p>
       </div>
     </div>
-    <p class="course-note">＊ 2回目以降のご参加（リピーター）の方は、申込時にお知らせください。次に作るものの相談を優先して受け付けます。お友達をご紹介いただく場合は、通常の「友達と2名以上」の割引料金が使えます。</p>
     <div class="section-cta">
-      <p>法人・団体でのご参加もできます（3名以上の団体枠は日程を別途調整します。料金は人数と内容に応じてお見積もりします）</p>
+      <p>法人・団体でのご参加もできます（3名以上は日程を別途調整、料金はお見積もり）</p>
       <a href="business.html" class="cta-btn dark">法人向けページを見る</a>
     </div>
   </div>
@@ -534,10 +495,8 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
     <p class="sec-eyebrow">BEFORE YOU COME</p>
     <h2>当日までにご用意ください</h2>
     <ul class="check-grid">
-      <li><span><strong>ノートPCと充電器</strong><br>WindowsまたはMac。iOSアプリのプランはMacが必要です。1日使うため、充電器もお持ちください。</span></li>
-      <li><span><strong>AIサブスクの事前登録（必須）</strong><br>Claude Pro または ChatGPT Plus（月額3,000円程度）のどちらかに、当日までに登録してください。Museを使う方は、Museの有料プランをご用意ください。</span></li>
-      <li><span><strong>ログイン情報</strong><br>当日使うAIアカウントのメールアドレスとパスワードをご確認ください。</span></li>
-      <li><span><strong>昼食</strong><br>お昼休憩（12:00〜13:00）の昼食は各自でお取りください。</span></li>
+      <li><span><strong>ノートPCと充電器</strong><br>Windows／Mac（iOSはMac）。充電器もお持ちください。</span></li>
+      <li><span><strong>AIサブスクの事前登録（必須）</strong><br>Claude Pro／ChatGPT Plus（月額3,000円程度）のいずれかに当日までに登録を。Museを使う方はClaudeの有料プランをご用意ください。当日使うアカウントのログイン情報もご確認ください。</span></li>
     </ul>
   </div>
 </section>
@@ -550,35 +509,19 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
     <div class="faq-list">
       <details>
         <summary>プログラミング未経験でも参加できますか？</summary>
-        <p>はい。セットアップから一緒に進め、つまずいたところもその場で講師が直接サポートします。専門用語もその場で説明します。</p>
-      </details>
-      <details>
-        <summary>Claude CodeとCodex、Museのどれを選べばよいですか？</summary>
-        <p>すでにClaude Proを契約している方はClaude Code、ChatGPT Plusを契約している方はCodexがおすすめです。Museを使ってみたい方はMuseを選べます。講座内容はどれでも進められます。</p>
-      </details>
-      <details>
-        <summary>無料プランのまま参加できますか？</summary>
-        <p>参加にはClaude ProまたはChatGPT Plusの有料プラン（月額3,000円程度）への事前登録が必要です。契約方法が不安な方は、申込時の質問欄にご記入ください。</p>
-      </details>
-      <details>
-        <summary>当日は何を作りますか？</summary>
-        <p>コースは「初心者向けセットアップ講習」「Muse完全マスター」「本格バイブコーディング」の3つから選び、テーマ（SNS投稿・動画づくり／SNS完全自動化／ゲーム開発／アプリ開発など）に沿って、その日のうちに完成を目指します。最初に作る範囲を一緒に整理します。</p>
+        <p>はい。セットアップから一緒に進め、つまずいたところはその場で直接サポートします。</p>
       </details>
       <details>
         <summary>会場と日程はいつ確定しますか？</summary>
-        <p>会場は岡山駅周辺の会議室です。申込が少人数の場合は、カフェ等での1対1形式に変更して開催する場合があります。希望日を確認後、確定した参加日と会場をメールでご案内します。希望日は複数選択できます。</p>
+        <p>会場は岡山駅周辺の会議室（少人数時はカフェ等での1対1形式の場合あり）。確定内容はメールでご案内します。希望日は複数選択可。</p>
       </details>
       <details>
         <summary>キャンセルはできますか？</summary>
-        <p>開催3日前までにメールでご連絡ください。事前決済の返金方法は、申込後の案内メールでお知らせします。</p>
+        <p>開催3日前までにメールでご連絡ください。返金方法は申込後の案内メールでお知らせします。</p>
       </details>
       <details>
         <summary>日程が合わない場合はどうすればよいですか？</summary>
-        <p>申込フォームの「質問・要望」欄に「先行案内希望」と書いて送信してください。次回日程が決まり次第、一般のご案内より先にメールでお知らせします。お支払いは日程確定後で大丈夫です。</p>
-      </details>
-      <details>
-        <summary>参加した後も相談できますか？</summary>
-        <p>有料オプションとして、後日フォローZoom（90分・2,000円）と2週間チャット伴走（3,000円）をご用意しています。ご希望の方は申込フォームの「質問・要望」欄にご記入ください。</p>
+        <p>フォームの「質問・要望」欄に「先行案内希望」と書いて送信してください。次回日程が決まり次第、先にメールでお知らせします（お支払いは日程確定後）。</p>
       </details>
     </div>
     <div class="section-cta">
@@ -612,11 +555,13 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
               <label class="chip mode-chip"><input type="radio" name="mode" value="オンライン" required>オンライン</label>
             </div>
           </div>
-          <!-- オンライン選択時だけ表示・必須 -->
-          <div class="field" id="online-fields" hidden aria-hidden="true">
-            <label for="f-online-dt">オンラインの希望日程（自由入力）</label>
-            <input id="f-online-dt" type="text" maxlength="200" placeholder="例）10月30日 19:00〜／平日19時以降／土曜午前" aria-describedby="online-dt-note">
-            <p class="field-note" id="online-dt-note">希望日や時間帯を直接入力してください。候補を複数書いても構いません。調整後、開催日時と接続方法をメールでご案内します。</p>
+          <!-- オンライン選択時だけ表示・必須 -->          <div class="field" id="online-fields" hidden aria-hidden="true">
+            希望日（水曜開催）
+            <p class="field-note">オンラインは毎週水曜が基本です。都合のよい日を選んでください（複数選択可）。</p>
+            <div class="chip-group" style="margin-top:4px" id="online-date-chips"></div>
+            <label for="f-online-dt" style="display:block;margin-top:14px">その他の希望（任意）</label>
+            <input id="f-online-dt" type="text" maxlength="200" placeholder="例）平日19時以降／土曜午前など" aria-describedby="online-dt-note">
+            <p class="field-note" id="online-dt-note">水曜以外をご希望の場合や、時間帯の希望はこちらへ。</p>
           </div>
           <div class="field">
             スレッズのお名前<br>
@@ -629,36 +574,42 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
           <div class="field offline-only">
             参加する会
             <div class="chip-group" style="margin-top:4px">
-              <button type="button" class="chip on" data-type="Muse完全マスター">Muse完全マスター（10〜17時）</button>
-              <button type="button" class="chip" data-type="本格バイブコーディング">本格バイブコーディング（10〜17時）</button>
-              <button type="button" class="chip" data-type="セットアップ講習">初心者向けセットアップ講習（10〜14時）</button>
+              <button type="button" class="chip on" data-type="Muse完全マスター">Muse完全マスター（11〜18時）</button>
+              <button type="button" class="chip" data-type="本格バイブコーディング">本格バイブコーディング（11〜18時）</button>
+              <button type="button" class="chip" data-type="セットアップ講習">初心者向けセットアップ講習（11〜15時）</button>
             </div>
-          </div>
-          <div class="field" id="plan-field">
-            希望プラン
+          </div>          <div class="field" id="plan-field">
+            やりたいこと
             <div class="chip-group" style="margin-top:4px">
               <button type="button" class="chip on" data-level="SNS投稿・動画づくり">SNS投稿・動画づくり</button>
               <button type="button" class="chip" data-level="SNS完全自動化">SNS完全自動化</button>
               <button type="button" class="chip" data-level="ゲーム開発">ゲーム開発</button>
               <button type="button" class="chip" data-level="アプリ開発">アプリ開発</button>
+              <button type="button" class="chip" data-level="業務の自動化・効率化">業務の自動化・効率化</button>
+              <button type="button" class="chip" data-level="ホームページ制作">ホームページ制作</button>
+              <button type="button" class="chip" data-level="画像・デザインづくり">画像・デザインづくり</button>
               <button type="button" class="chip" data-level="Xリサーチの自動化">Xリサーチの自動化</button>
               <button type="button" class="chip" data-level="その他">その他</button>
             </div>
-            <p class="field-note">アプリ開発のテーマは、内容によってMacが必要な場合があります。「その他」の方は「作ってみたいもの」に内容を書いてください。</p>
+            <p class="field-note">アプリ開発は内容によりMacが必要な場合があります。「その他」は「作ってみたいもの」に内容を書いてください。</p>
           </div>
           <div class="field">
             希望するAI
-            <p class="field-note">当日メインで使用するものを1つ選んでください。</p>
+            <p class="field-note"></p>
             <div class="chip-group" style="margin-top:4px">
               <button type="button" class="chip on" data-ai="Claude Code">Claude Code</button>
               <button type="button" class="chip" data-ai="Codex">Codex</button>
               <button type="button" class="chip" data-ai="Muse">Muse</button>
             </div>
-          </div>
-          <div class="field offline-only">
+          </div>          <div class="field offline-only">
             希望日程
             <p class="field-note" id="date-help"></p>
             <div class="chip-group" style="margin-top:4px" id="date-chips"></div>
+          </div>
+          <div class="field offline-only">
+            <label for="f-offline-dt">その他の希望日（任意）</label>
+            <input id="f-offline-dt" type="text" maxlength="200" placeholder="例）12月20日（土）／平日の夜など">
+            <p class="field-note">開催日以外をご希望の場合に。人数が集まれば別日程で実施できます。</p>
           </div>
         </div>
         <div style="display:flex;flex-direction:column;gap:18px">
@@ -714,14 +665,12 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
           <div style="font-size:14px;letter-spacing:.18em;font-weight:700">ご確認ください</div>
           <div class="confirm-note">
             <div id="payment-note">参加費 3,500円（ドリンク付き）は<mark>当日会場でお支払い</mark>です。</div>
-            <div id="venue-note">会場は岡山駅周辺の会議室（少人数の場合はカフェ等での1対1形式になる場合があります）。確定した会場と参加日は、後日メールでご案内します。</div>
-            <div>ノートPCは必須です（iOSプランはMac）。AIサブスク（月額3,000円程度）への事前登録が必要です。昼食は各自でお取りください。</div>
+            <div id="venue-note">会場は岡山駅周辺の会議室（少人数の場合はカフェ等での1対1形式の場合あり）。確定内容は後日メールでご案内します。</div>
+            <div>ノートPC必須（iOSプランはMac）。AIサブスク（月額3,000円程度）の事前登録が必要です。昼食は各自。</div>
           </div>
           <button type="button" class="form-btn" id="btn-submit">この内容で申し込む</button>
           <button type="button" class="form-btn sec" id="btn-back">入力内容に戻る</button>
-          <p class="status-msg" id="msg2"></p>
-          <p style="font-size:12.5px;line-height:1.7;color:var(--dim)">＊ キャンセルは開催3日前までにメールにてご連絡ください。</p>
-        </div>
+          <p class="status-msg" id="msg2"></p>        </div>
       </div>
     </div>
 
@@ -733,7 +682,7 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
       <div class="success-meta" id="s3-meta"></div>
       <!-- 事前払い：予約保存の成功後だけ表示。自動移動しなかった場合もボタンから進める -->
       <div class="confirm-note" id="s3-pay" hidden style="margin-bottom:20px;max-width:640px">
-        <div><mark>お支払い待ち</mark> 予約は完了しています。続けて参加費 <strong id="s3-pay-price"></strong> をStripe（オンライン決済サービス）でお支払いください。</div>
+        <div><mark>お支払い待ち</mark> 予約は完了しています。続けて参加費 <strong id="s3-pay-price"></strong> をStripeでお支払いください。</div>
         <div id="s3-pay-status" aria-live="polite"></div>
         <a class="cta-btn dark" id="s3-pay-btn" href="#" style="text-align:center">Stripeで支払う</a>
       </div>
@@ -761,7 +710,7 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
       <a href="mailto:degitail647@gmail.com" class="footer-email">degitail647@gmail.com</a>
     </div>
     <div class="footer-detail">
-      Claude Code &amp; Codex &amp; Muse 勉強合宿 in 岡山<br>
+      AIエージェント勉強会 in 岡山<br>
       <span id="footer-dates"></span><br>
       <a href="online-lecture.html" style="text-decoration:underline">オンライン講座はこちら</a>
     </div>
@@ -774,9 +723,9 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
 // accepting:false の回はカードに「終了」等の status を表示し、予約チップには出さない
 const EVENTS = [
   {date:'2026-12-16',label:'12月16日（水）',formLabel:'12/16（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
-  {date:'2026-12-19',label:'12月19日（土）',formLabel:'12/19（土）',time:'対面（岡山）1日コース 10:00〜17:00／セットアップ講習 10:00〜14:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
+  {date:'2026-12-19',label:'12月19日（土）',formLabel:'12/19（土）',time:'対面（岡山）1日コース 11:00〜18:00／セットアップ講習 11:00〜15:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
   {date:'2026-12-23',label:'12月23日（水）',formLabel:'12/23（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
-  {date:'2026-12-27',label:'12月27日（日）',formLabel:'12/27（日）',time:'対面（岡山）1日コース 10:00〜17:00／セットアップ講習 10:00〜14:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
+  {date:'2026-12-27',label:'12月27日（日）',formLabel:'12/27（日）',time:'対面（岡山）1日コース 11:00〜18:00／セットアップ講習 11:00〜15:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
   {date:'2026-12-30',label:'12月30日（水）',formLabel:'12/30（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
   {date:'2027-01-06',label:'1月6日（水）',formLabel:'1/6（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
   {date:'2027-01-13',label:'1月13日（水）',formLabel:'1/13（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
@@ -784,16 +733,16 @@ const EVENTS = [
   {date:'2027-01-27',label:'1月27日（水）',formLabel:'1/27（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
   {date:'2027-02-03',label:'2月3日（水）',formLabel:'2/3（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
   {date:'2027-02-10',label:'2月10日（水）',formLabel:'2/10（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
-  {date:'2027-02-13',label:'2月13日（土）',formLabel:'2/13（土）',time:'対面（岡山）1日コース 10:00〜17:00／セットアップ講習 10:00〜14:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
+  {date:'2027-02-13',label:'2月13日（土）',formLabel:'2/13（土）',time:'対面（岡山）1日コース 11:00〜18:00／セットアップ講習 11:00〜15:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
   {date:'2027-02-17',label:'2月17日（水）',formLabel:'2/17（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
   {date:'2027-02-24',label:'2月24日（水）',formLabel:'2/24（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
-  {date:'2027-02-28',label:'2月28日（日）',formLabel:'2/28（日）',time:'対面（岡山）1日コース 10:00〜17:00／セットアップ講習 10:00〜14:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
+  {date:'2027-02-28',label:'2月28日（日）',formLabel:'2/28（日）',time:'対面（岡山）1日コース 11:00〜18:00／セットアップ講習 11:00〜15:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
   {date:'2027-03-03',label:'3月3日（水）',formLabel:'3/3（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
   {date:'2027-03-10',label:'3月10日（水）',formLabel:'3/10（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
-  {date:'2027-03-13',label:'3月13日（土）',formLabel:'3/13（土）',time:'対面（岡山）1日コース 10:00〜17:00／セットアップ講習 10:00〜14:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
+  {date:'2027-03-13',label:'3月13日（土）',formLabel:'3/13（土）',time:'対面（岡山）1日コース 11:00〜18:00／セットアップ講習 11:00〜15:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
   {date:'2027-03-17',label:'3月17日（水）',formLabel:'3/17（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
   {date:'2027-03-24',label:'3月24日（水）',formLabel:'3/24（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
-  {date:'2027-03-28',label:'3月28日（日）',formLabel:'3/28（日）',time:'対面（岡山）1日コース 10:00〜17:00／セットアップ講習 10:00〜14:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
+  {date:'2027-03-28',label:'3月28日（日）',formLabel:'3/28（日）',time:'対面（岡山）1日コース 11:00〜18:00／セットアップ講習 11:00〜15:00',capacity:6,remaining:6,accepting:true,mode:'offline'},
   {date:'2027-03-31',label:'3月31日（水）',formLabel:'3/31（水）',time:'オンライン（Zoom）時間は申込後に調整します',capacity:6,remaining:6,accepting:true,mode:'online'},
 ];
 const OPEN_EVENTS = EVENTS.filter(e=>e.accepting&&e.remaining>0&&e.mode!=='online');
@@ -859,7 +808,7 @@ document.getElementById('hero-capacity').textContent=OPEN_EVENTS.length
   ? `対面は各回${OPEN_EVENTS[0].capacity}名`
   : '受付終了';
 document.getElementById('date-help').textContent=OPEN_EVENTS.length
-  ? `参加はいずれか1日です。都合のよい日を複数選べます。定員${OPEN_EVENTS[0].capacity}名。確定後にメールでご連絡します。`
+  ? `参加はいずれか1日です。定員${OPEN_EVENTS[0].capacity}名。確定後にメールでご連絡します。`
   : '次回日程は調整中です。先行案内をご希望の方は、希望日程を選ばずに、質問・要望欄へ「先行案内希望」と書いてお申し込みください。お支払いは日程確定後のご案内で大丈夫です。';
 document.getElementById('footer-dates').textContent=OPEN_EVENTS.length
   ? `${summary.replace('　',' ')} ／ 岡山駅周辺の会議室／ 各回${OPEN_EVENTS[0].capacity}名`
@@ -878,9 +827,9 @@ const STRIPE_LINK_PREPAID_1800 = 'https://buy.stripe.com/28E9AU4BX1Fj1IS8gY3Ru01
 
 // 参加する会ごとの時間と料金（ここを編集すれば表示・申込・決済リンクがすべて変わる）
 const TYPES = {
-  'Muse完全マスター':{time:'10:00〜17:00',prices:{'当日払い':'3,500円','事前決済':'3,000円','友達と2名以上':'2,800円','リピーター':'2,500円'},stripe:STRIPE_LINK_PREPAID_3000},
-  '本格バイブコーディング':{time:'10:00〜17:00',prices:{'当日払い':'3,500円','事前決済':'3,000円','友達と2名以上':'2,800円','リピーター':'2,500円'},stripe:STRIPE_LINK_PREPAID_3000},
-  'セットアップ講習':{time:'10:00〜14:00',prices:{'当日払い':'2,000円','事前決済':'1,800円','友達と2名以上':'1,800円','リピーター':'1,500円'},stripe:STRIPE_LINK_PREPAID_1800},
+  'Muse完全マスター':{time:'11:00〜18:00',prices:{'当日払い':'3,500円','事前決済':'3,000円','友達と2名以上':'2,800円','リピーター':'2,500円'},stripe:STRIPE_LINK_PREPAID_3000},
+  '本格バイブコーディング':{time:'11:00〜18:00',prices:{'当日払い':'3,500円','事前決済':'3,000円','友達と2名以上':'2,800円','リピーター':'2,500円'},stripe:STRIPE_LINK_PREPAID_3000},
+  'セットアップ講習':{time:'11:00〜15:00',prices:{'当日払い':'2,000円','事前決済':'1,800円','友達と2名以上':'1,800円','リピーター':'1,500円'},stripe:STRIPE_LINK_PREPAID_1800},
 };
 const STRIPE_REDIRECT_DELAY_MS = 1500;
 let stripeTimer = null;
@@ -895,7 +844,7 @@ function stripeLinkFor(payment){
 
 // ── フォーム状態 ──
 const s = {
-  name:'',email:'',type:'Muse完全マスター',plan:'SNS投稿・動画づくり',level:'',ai:'Claude Code',dates:[],
+  name:'',email:'',type:'Muse完全マスター',plan:'SNS投稿・動画づくり',level:'',ai:'Claude Code',dates:[],onlineDates:[],offlinePreferredDate:'',
   experience:'まったくの未経験',idea:'',note:'',
   payment:'当日払い',price:'3,500円',referrer:'',
   participationMode:'オフライン（岡山会場）',onlinePreferredDatetime:''
@@ -908,8 +857,8 @@ const isOnline=()=>s.participationMode===ONLINE;
 // 参加方法ごとに使う値。もう一方のモードの入力値は混ぜない
 function modeValues(){
   return isOnline()
-    ? {dates:'',payment:s.payment,price:s.price,referrer:s.referrer,onlinePreferredDatetime:s.onlinePreferredDatetime}
-    : {dates:s.dates.join('・'),payment:s.payment,price:s.price,referrer:s.referrer,onlinePreferredDatetime:''};
+    ? {dates:s.onlineDates.join('・'),payment:s.payment,price:s.price,referrer:s.referrer,onlinePreferredDatetime:s.onlinePreferredDatetime}
+    : {dates:[s.dates.join('・'),s.offlinePreferredDate?`その他希望：${s.offlinePreferredDate}`:''].filter(Boolean).join('／'),payment:s.payment,price:s.price,referrer:s.referrer,onlinePreferredDatetime:''};
 }
 
 // 参加する会の表示（スプレッドシートの「コース」列には「勉強合宿：プラン名」または会の名前を入れる）
@@ -944,12 +893,12 @@ function updatePrice(){
 
 // ── 参加方法：オフライン項目／オンライン項目の表示切り替え ──
 const onlineDt=document.getElementById('f-online-dt');
+const offlineDt=document.getElementById('f-offline-dt');
 function applyMode(){
   const online=isOnline();
   document.querySelectorAll('.offline-only').forEach(el=>{ el.hidden=online; el.setAttribute('aria-hidden',online); });
   const of=document.getElementById('online-fields');
-  of.hidden=!online; of.setAttribute('aria-hidden',!online);
-  onlineDt.required=online;
+  of.hidden=!online; of.setAttribute('aria-hidden',!online);  onlineDt.required=false;
   onlineDt.removeAttribute('aria-invalid');
   document.querySelectorAll('input[name="mode"]').forEach(r=>{
     r.checked=r.value===s.participationMode;
@@ -976,8 +925,24 @@ OPEN_EVENTS.forEach(e=>{
     i<0 ? s.dates.push(d) : s.dates.splice(i,1);
     b.classList.toggle('on', s.dates.includes(d));
     b.setAttribute('aria-pressed', s.dates.includes(d));
+  };  dateWrap.appendChild(b);
+});
+
+// ── オンライン日程チップ生成（水曜開催分）──
+const onlineDateWrap = document.getElementById('online-date-chips');
+EVENTS.filter(e=>e.accepting&&e.remaining>0&&e.mode==='online').forEach(e=>{
+  const d=e.formLabel;
+  const b = document.createElement('button');
+  b.type='button'; b.className='chip'; b.textContent=d;
+  b.setAttribute('aria-pressed','false');
+  b.setAttribute('aria-label',`${d} オンライン開催`);
+  b.onclick=()=>{
+    const i=s.onlineDates.indexOf(d);
+    i<0 ? s.onlineDates.push(d) : s.onlineDates.splice(i,1);
+    b.classList.toggle('on', s.onlineDates.includes(d));
+    b.setAttribute('aria-pressed', s.onlineDates.includes(d));
   };
-  dateWrap.appendChild(b);
+  onlineDateWrap.appendChild(b);
 });
 
 // ── 受講レベル・使用AI・支払い方法 ──
@@ -1026,10 +991,10 @@ document.getElementById('form1').onsubmit=e=>{
   s.idea=document.getElementById('f-idea').value.trim();
   s.note=document.getElementById('f-note').value.trim();
   // 非表示側の入力は読まない（もう一方のモードの値を持ち越さない）
-  s.referrer=document.getElementById('f-referrer').value.trim();
-  s.onlinePreferredDatetime=isOnline()?onlineDt.value.trim():'';
-  if(isOnline()&&!s.onlinePreferredDatetime){
-    document.getElementById('msg1').textContent='オンライン参加の方は、希望日程を入力してください。';
+  s.referrer=document.getElementById('f-referrer').value.trim();  s.onlinePreferredDatetime=isOnline()?onlineDt.value.trim():'';
+  s.offlinePreferredDate=isOnline()?'':offlineDt.value.trim();
+  if(isOnline()&&!s.onlineDates.length&&!s.onlinePreferredDatetime){
+    document.getElementById('msg1').textContent='オンライン参加の方は、希望日（水曜）から選ぶか、その他の希望を入力してください。';
     onlineDt.setAttribute('aria-invalid','true');
     onlineDt.focus();
     return;
@@ -1045,9 +1010,8 @@ document.getElementById('form1').onsubmit=e=>{
     return;
   }
   // 確認テーブル
-  const m=modeValues();
-  const modeRows=isOnline()
-    ? [['希望日程',m.onlinePreferredDatetime],['支払い',`${m.payment}（${m.price}${m.payment==='友達と2名以上'?'/人':''}）`],['同行者',m.referrer||'（該当なし）']]
+  const m=modeValues();  const modeRows=isOnline()
+    ? [['希望日程',[m.dates,m.onlinePreferredDatetime?`その他：${m.onlinePreferredDatetime}`:''].filter(Boolean).join('／')||'（未選択）'],['支払い',`${m.payment}（${m.price}${m.payment==='友達と2名以上'?'/人':''}）`],['同行者',m.referrer||'（該当なし）']]
     : [['希望日程',m.dates||'（未選択）'],['支払い',`${m.payment}（${m.price}）`],['同行者',m.referrer||'（該当なし）']];
   const rows=[['参加方法',s.participationMode],['スレッズ名',s.name],['メール',s.email],['参加する会',s.level],['希望AI',s.ai],
     ...modeRows,['AI経験',s.experience],['作りたいもの',s.idea||'（未記入）'],['質問・要望',s.note||'（未記入）']];
@@ -1068,7 +1032,7 @@ document.getElementById('form1').onsubmit=e=>{
   document.getElementById('payment-note').innerHTML=paymentText;
   document.getElementById('venue-note').textContent=isOnline()
     ? 'ご希望の日程をもとに調整し、オンラインの開催日時と接続方法を後日メールでご案内します。'
-    : '会場は岡山駅周辺の会議室（少人数の場合はカフェ等での1対1形式になる場合があります）。確定した会場と参加日は、後日メールでご案内します。';
+    : '会場は岡山駅周辺の会議室（少人数の場合はカフェ等での1対1形式の場合あり）。確定内容は後日メールでご案内します。';
   // 申込ID：確認画面ごとに1つ。再送信しても同じIDなのでシート側で二重登録を防げる
   s.submissionId=`${Date.now()}_${Math.random().toString(36).slice(2,9)}`;
   showStep(2);
@@ -1091,7 +1055,7 @@ document.getElementById('btn-submit').onclick=async()=>{
     participationMode:s.participationMode,
     onlinePreferredDatetime:m.onlinePreferredDatetime,
     // 「コース」列には勉強合宿のプランを入れる。現行のシート受信スクリプトは既知の列しか書かないため、オンラインの希望日程は「希望日程」列にも入れる
-    dates:isOnline()?`オンライン希望日程：${m.onlinePreferredDatetime}`:(m.dates||'（未選択）'),
+    dates:isOnline()?`オンライン希望日：${m.dates||'（未選択）'}${m.onlinePreferredDatetime?`／その他：${m.onlinePreferredDatetime}`:''}`:(m.dates||'（未選択）'),
     experience:s.experience,payment:m.payment,price:m.price,referrer:m.referrer,
     idea:s.idea||'',note:s.note||'',
     submissionId:s.submissionId,
@@ -1166,8 +1130,7 @@ function completeStep(){
     `<div class="k">参加方法</div><div>${s.participationMode}</div>`+
     `<div class="k">参加する会</div><div>${s.level}</div>`+
     `<div class="k">希望AI</div><div>${s.ai}</div>`+
-    (isOnline()
-      ? `<div class="k">希望日程</div><div style="overflow-wrap:anywhere">${m.onlinePreferredDatetime}</div>`+
+    (isOnline()      ? `<div class="k">希望日程</div><div style="overflow-wrap:anywhere">${[m.dates,m.onlinePreferredDatetime?`その他：${m.onlinePreferredDatetime}`:''].filter(Boolean).join('／')||'（未選択）'}</div>`+
         `<div class="k">参加費</div><div>${s.price}（${s.payment}）</div>`
       : `<div class="k">希望日程</div><div>${m.dates||'（未選択）'}</div>`+
         `<div class="k">参加費</div><div>${s.price}（${s.payment}）</div>`);
@@ -1186,7 +1149,7 @@ function completeStep(){
 
 document.getElementById('btn-reset').onclick=()=>{
   clearTimeout(stripeTimer);
-  s.name='';s.email='';s.type='Muse完全マスター';s.plan='SNS投稿・動画づくり';s.level='';s.ai='Claude Code';s.dates=[];
+  s.name='';s.email='';s.type='Muse完全マスター';s.plan='SNS投稿・動画づくり';s.level='';s.ai='Claude Code';s.dates=[];s.onlineDates=[];s.offlinePreferredDate='';
   s.experience='まったくの未経験';s.idea='';s.note='';
   s.payment='当日払い';s.price='3,500円';s.referrer='';
   s.participationMode='オフライン（岡山会場）';s.onlinePreferredDatetime='';
@@ -1195,14 +1158,13 @@ document.getElementById('btn-reset').onclick=()=>{
   document.getElementById('f-email').value='';
   document.getElementById('f-idea').value='';
   document.getElementById('f-note').value='';
-  document.getElementById('f-referrer').value='';
-  onlineDt.value='';
+  document.getElementById('f-referrer').value='';  onlineDt.value='';
+  offlineDt.value='';
   applyMode();
   document.querySelectorAll('[data-level],[data-ai],[data-payment]').forEach((b,i,list)=>{
     const group=b.hasAttribute('data-level')?'level':b.hasAttribute('data-ai')?'ai':'payment';
     b.classList.toggle('on',b===document.querySelector(`[data-${group}]`));
-  });
-  document.querySelectorAll('#date-chips .chip').forEach(b=>{ b.classList.remove('on'); b.setAttribute('aria-pressed','false'); });
+  });  document.querySelectorAll('#date-chips .chip, #online-date-chips .chip').forEach(b=>{ b.classList.remove('on'); b.setAttribute('aria-pressed','false'); });
   showStep(1);
 };
 
