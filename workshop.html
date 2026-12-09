@@ -450,7 +450,7 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
           </tr>
           <tr>
             <td>初心者向けセットアップ講習<span class="pt-sub">11:00〜15:00</span></td>
-            <td>2,000円</td><td>1,800円</td><td>1,800円</td><td>1,500円</td>
+            <td colspan="4" style="text-align:center">2,500円（料金一律）</td>
           </tr>
           <tr>
             <td>オンライン参加<span class="pt-sub">毎週水曜・Zoom（時間は調整）</span></td>
@@ -827,7 +827,7 @@ const STRIPE_LINK_PREPAID_1800 = 'https://buy.stripe.com/28E9AU4BX1Fj1IS8gY3Ru01
 const TYPES = {
   'Muse完全マスター':{time:'11:00〜18:00',prices:{'当日払い':'3,500円','事前決済':'3,000円','友達と2名以上':'2,800円','リピーター':'2,800円'},stripe:STRIPE_LINK_PREPAID_3000},
   '本格バイブコーディング':{time:'11:00〜18:00',prices:{'当日払い':'3,500円','事前決済':'3,000円','友達と2名以上':'2,800円','リピーター':'2,800円'},stripe:STRIPE_LINK_PREPAID_3000},
-  'セットアップ講習':{time:'11:00〜15:00',prices:{'当日払い':'2,000円','事前決済':'1,800円','友達と2名以上':'1,800円','リピーター':'1,500円'},stripe:STRIPE_LINK_PREPAID_1800},
+  'セットアップ講習':{time:'11:00〜15:00',prices:{'当日払い':'2,500円','事前決済':'2,500円','友達と2名以上':'2,500円','リピーター':'2,500円'},stripe:''},
 };
 const STRIPE_REDIRECT_DELAY_MS = 1500;
 let stripeTimer = null;
