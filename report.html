@@ -73,6 +73,17 @@ nav .nav-cta:hover{background:var(--black);color:var(--paper)}
 .s-light .sec h2{border-color:var(--dark)}
 .s-dark .sec h2{border-color:var(--paper)}
 
+
+/* ── INTERVIEW VIDEO ── */
+.interview-video{border:2px solid var(--dark);background:var(--dark)}
+.interview-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.interview-body{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:28px;margin-top:22px;align-items:start}
+.interview-lead{font-size:16px;line-height:1.95}
+.interview-quotes{list-style:none;display:grid;gap:12px}
+.interview-quotes li{border-top:2px solid var(--dark);padding-top:10px;font-size:14.5px;line-height:1.8}
+.interview-note{font-size:12.5px;color:var(--dim);margin-top:16px;line-height:1.8}
+@media(max-width:720px){.interview-body{grid-template-columns:1fr}}
+
 /* ── COURSES ── */
 .courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-bottom:18px}
 .course-card{border:2px solid var(--dark);padding:24px;display:flex;flex-direction:column;gap:12px}
@@ -259,6 +270,26 @@ footer{background:var(--dark);color:var(--paper);padding:44px 0;border-top:2px s
     <p class="hero-lead">参加者が、その日に作ったもの。</p>
     <p class="hero-body">勉強会では、参加者が選んだコースとテーマに沿って、その日のうちに1つを完成させます。このページでは、開催の様子と、参加者が実際に作ったものを紹介します。</p>
     <a href="workshop.html#reserve" class="cta-btn">勉強会に申し込む</a>
+  </div>
+</section>
+
+
+<section class="s-light">
+  <div class="wrap sec">
+    <p class="sec-eyebrow">INTERVIEW</p>
+    <h2>岡山リアルAI勉強会インタビュー</h2>
+    <div class="interview-video">
+      <video controls preload="metadata" poster="素材/interview-poster-20261213.jpg" src="素材/okayama-real-ai-interview.mp4"></video>
+    </div>
+    <div class="interview-body">
+      <p class="interview-lead">ChatGPTを検索でしか使っていなかった参加者が、Instagram自動化を目指して参加し、当日に記事作成と投稿まで進めた体験を聞きました。対面で「ボタンの場所」から質問できることの価値や、初心者におすすめしたい理由も話しています。</p>
+      <ul class="interview-quotes">
+        <li>「何をどうしたらどうなるのか分からなかったので、とりあえず人間に聞きたいと思って参加しました」</li>
+        <li>「ここにボタンありますよ、と教えてもらえるのが一番ありがたかったです」</li>
+        <li>「AIをちょっと勉強したいけど、何からやったら分からないという初めての人にすすめたいです」</li>
+      </ul>
+    </div>
+    <p class="interview-note">＊ 実際のインタビューをもとに、人物をキャラクターに置き換えて再構成した動画です。声はAI音声で、参加者は匿名です。</p>
   </div>
 </section>
 
